@@ -1,0 +1,15 @@
+{
+  "key.critcrosshair.open": "Открыть настройки прицела",
+  "key.category.critcrosshair.main": "CritCrosshair",
+  "critcrosshair.screen.title": "Настройки прицела",
+  "critcrosshair.option.shape": "Форма: %s",
+  "critcrosshair.shape.cross": "Крестик",
+  "critcrosshair.shape.dot": "Точка",
+  "critcrosshair.shape.circle": "Круг",
+  "critcrosshair.option.length": "Длина линий: %s",
+  "critcrosshair.option.gap": "Зазор в центре: %s",
+  "critcrosshair.option.size": "Размер: %s",
+  "critcrosshair.option.radius": "Радиус: %s",
+  "critcrosshair.option.crit_red": "Красный при готовности крита: %s",
+  "critcrosshair.option.reset": "Сбросить настройки"
+}

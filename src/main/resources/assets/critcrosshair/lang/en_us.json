@@ -1,0 +1,15 @@
+{
+  "key.critcrosshair.open": "Open Crosshair Settings",
+  "key.category.critcrosshair.main": "CritCrosshair",
+  "critcrosshair.screen.title": "Crosshair Settings",
+  "critcrosshair.option.shape": "Shape: %s",
+  "critcrosshair.shape.cross": "Cross",
+  "critcrosshair.shape.dot": "Dot",
+  "critcrosshair.shape.circle": "Circle",
+  "critcrosshair.option.length": "Line length: %s",
+  "critcrosshair.option.gap": "Center gap: %s",
+  "critcrosshair.option.size": "Size: %s",
+  "critcrosshair.option.radius": "Radius: %s",
+  "critcrosshair.option.crit_red": "Red on crit ready: %s",
+  "critcrosshair.option.reset": "Reset settings"
+}
